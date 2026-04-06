@@ -1,0 +1,54 @@
+<!-- ВАРИАНТ 55 -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title> Трансформация и анимация</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <script src="./d3.v7.min.js"></script>
+    <script src="JavaScript/d3.v7.min.js"></script>
+    <script src="JavaScript/main.js"></script>
+    <script src="JavaScript/image.js"></script>
+    <script src="JavaScript/path.js"></script>
+</head>
+<body>
+
+<form id="setting">
+
+    <p class="time" id="time"> Время анимации <br>
+        <label for="animationTime"> Время(сек):
+            <input type="number" id="animationTime" value="5">
+        </label>
+    </p>
+
+    <p class="fields" id="scale"> Масштаб <br>
+
+        <label for="mx">по x:
+            <input type="number" id="mx" value="0.5" max="10" min="0.1">
+        </label>
+        <br>
+
+        <label for="my">по y:
+            <input type="number" id="my" value="0.5" max="10" min="0.1">
+        </label>
+    </p>
+
+    <p class="fields" id="turn"> Поворот <br>
+
+        <label for="angle">угол:
+            <input type="number" id="angle" value="0" max="360" min="0">
+        </label>
+        <br>
+    </p>
+
+    <p>
+        <input type="button" id="draw" value="Анимировать">
+        <input type="button" value="Очистить">
+    </p>
+
+</form>
+
+<svg></svg>
+
+</body>
+</html>

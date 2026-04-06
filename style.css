@@ -1,0 +1,39 @@
+svg {
+    border: thin black solid;
+}
+
+#time {
+    display: inline-block;
+    margin-bottom: 0px;
+    vertical-align: top;
+    margin-right: 20px;
+}
+
+#time input {
+    width: 75px;
+}
+
+#turn {
+    display: inline-block;
+    margin-bottom: 0px;
+    vertical-align: top;
+}
+
+#scale {
+    display: inline-block;
+    margin-bottom: 0px;
+    vertical-align: top;
+    margin-right: 20px;
+}
+
+p {
+    font-weight: bold;
+}
+
+label {
+    font-weight: normal;
+}
+
+#animationButton {
+    margin-bottom : 10px;
+}
